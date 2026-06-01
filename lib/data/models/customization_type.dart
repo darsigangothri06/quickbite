@@ -1,0 +1,4 @@
+enum CustomizationType {
+  single,
+  multi,
+}
